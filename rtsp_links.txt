@@ -1,0 +1,23 @@
+# RTSP Links Configuration File
+# Format: VIDEO_PATH, Channel_Name, App1, App2, App3, ...
+#
+# Available Apps:
+# - PeopleCounter: Bidirectional footfall tracking
+# - Shoplifting: Suspicious behavior detection
+# - Heatmap: Customer engagement zones
+# - Generic: Multi-class object detection
+# - QPOS: Point-of-sale screen monitoring
+# - QueueMonitor: Queue length and analytics
+# - ShutterMonitor: Shop open/close time tracking
+# - Security: Security personnel interaction monitoring
+# - KitchenCompliance: Kitchen compliance monitoring
+#
+# Using local video file for testing
+Mobile_TeaToast.mp4, Kitchen Camera, KitchenCompliance
+Mobile_TeaToast.mp4, Main Entrance, PeopleCounter
+Mobile_TeaToast.mp4, Checkout Area, QueueMonitor, Shoplifting
+Mobile_TeaToast.mp4, Store Floor, Heatmap, Generic
+Mobile_TeaToast.mp4, Main Gate, ShutterMonitor
+Mobile_TeaToast.mp4, Security Post, Security
+Mobile_TeaToast.mp4, Point of Sale, QPOS
+
