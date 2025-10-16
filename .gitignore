@@ -27,25 +27,8 @@ env/
 ENV/
 env.bak/
 venv.bak/
-
-# Database files
-*.db
-*.sqlite
-*.sqlite3
-
-# Model files (large files - consider using Git LFS)
-*.pt
-*.pth
-*.h5
-*.onnx
-
-# Video files (large files - consider using Git LFS)
-*.mp4
-*.avi
-*.mov
-*.mkv
-*.wmv
-*.flv
+**/venv/**
+**/env/**
 
 # IDE
 .vscode/
@@ -67,26 +50,11 @@ Thumbs.db
 *.log
 logs/
 
-# Environment variables
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+# Database
+*.db
+*.sqlite
+*.sqlite3
 
 # Temporary files
 *.tmp
 *.temp
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# pytest
-.pytest_cache/
-.coverage
-htmlcov/
-
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
